@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+    "asyncapify",
+    "asyncapify-gen",
+    "asyncapify-axum",
+    "examples/axum-websocket-service"
+]
